@@ -19,11 +19,11 @@ Splunk
 Ubuntu was used as operating system for the host machine. The tools Ansible, Cuckoo, VirtualBox and Sigma are installed on the host machine. The virtual environment controlled by VirtualBox consists of an analysis virtual machine and a SIEM virtual machine. The analysis VM is a windows machine and CentOS is used for the SIEM virtual machine. I suggest to use the same operating systems to ensure the best possible compatibility. Of course other operating systems could be used with adaption of the configuration and/or the Ansible playbook. 
 
 As already explained, the heart of the project is Ansible. Therefore a lot of configurations needs to be done in group_vars/all.yml:
-ansible_user: The user, which runs Ansible.
-ypsilon_path: The path to the ypsilon project.
-path_to_report_folder: The report folder in which the reports are stored.
-sigma_target: splunk or elk
-sigma_rule_name: The name of the sigma rule.
-sigma_rule_path: The path to the sigma rule.
-sigma_converter_path: The path to the sigma converter.
+- ansible_user: The user, which runs Ansible.
+- ypsilon_path: The path to the ypsilon project.
+- path_to_report_folder: The report folder in which the reports are stored.
+- sigma_target: splunk or elk
+- sigma_rule_name: The name of the sigma rule.
+- sigma_rule_path: The path to the sigma rule.
+- sigma_converter_path: The path to the sigma converter.
  
