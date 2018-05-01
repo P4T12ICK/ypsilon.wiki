@@ -7,3 +7,6 @@ https://docs.splunk.com/Documentation/Splunk/7.1.0/Admin/Inputsconf
 If you or your company don't have an enterprise license of Splunk, you can use the free license of Splunk, which have some limitations described under the following link:
 https://docs.splunk.com/Documentation/Splunk/7.1.0/Admin/TypesofSplunklicenses
 
+The Use Cases are triggered using Splunks REST API. Therefore it has to be enabled with the following option. In the server.conf the following option needs to be set:
+[general]. 
+allowRemoteLogin = always. 
